@@ -1,0 +1,38 @@
+{
+  "site": {
+    "tagline": "Vansh Malik Portfolio"
+  },
+  "hero": {
+    "taglineHighlight": "web applications",
+    "freelanceNote": "Open to internships, freelance, and full-time opportunities.",
+    "availableLabel": "Available for work",
+    "pills": [
+      "Full Stack Developer",
+      "AI Applications",
+      "Software Engineer",
+      "System Design"
+    ],
+    "specialistStat": {
+      "value": "Full Stack + AI",
+      "label": "Focus"
+    }
+  },
+  "interstitial": {
+    "availabilityLabel": "Availability",
+    "basedInLabel": "Based in",
+    "statLabels": [
+      "Major\nprojects",
+      "LeetCode\nproblems",
+      "CGPA"
+    ]
+  },
+  "footer": {
+    "eyebrow": "Open to Opportunities",
+    "ctaLines": [
+      "Building fast,",
+      "intelligent, and",
+      "scalable systems."
+    ],
+    "ctaAccent": "sharp."
+  }
+}

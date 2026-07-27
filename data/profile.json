@@ -1,0 +1,218 @@
+{
+  "name": {
+    "first": "Vansh",
+    "last": "Malik",
+    "full": "Vansh Malik"
+  },
+  "email": "vanshmalik.id@gmail.com",
+  "tagline": "Building scalable full-stack and AI-powered web applications.",
+  "description": "Full Stack Developer focused on production-ready web applications, backend systems, and AI-integrated products.",
+  "roles": {
+    "short": "Software Engineer",
+    "detailed": "Full-Stack Developer · Backend Systems · AI Applications"
+  },
+  "location": {
+    "based": "India",
+    "availability": "Open to opportunities"
+  },
+  "available": true,
+  "bio": "Final-year B.Tech CSE student at MIET building production-ready web applications with React, Next.js, Node.js, MongoDB, Java, TypeScript, JWT, Redis, and AI integrations. Focused on clean system design, performance, and shipping practical products.",
+  "stats": [
+    {
+      "value": "3+",
+      "label": "Major Projects"
+    },
+    {
+      "value": "300+",
+      "label": "LeetCode Problems"
+    },
+    {
+      "value": "7.37",
+      "label": "CGPA"
+    }
+  ],
+  "skills": [
+    "Full Stack Developer",
+    "AI Applications",
+    "Backend Systems",
+    "Problem Solver",
+    "React.js",
+    "Next.js",
+    "JavaScript",
+    "TypeScript",
+    "Java",
+    "Node.js",
+    "MongoDB",
+    "Redis"
+  ],
+  "experience": [
+    {
+      "id": 1,
+      "role": "Full Stack Developer",
+      "company": "project-shortenlink.png Pro",
+      "companyShort": "project-shortenlink.png PRO",
+      "type": "Project",
+      "location": "India",
+      "period": "2026",
+      "periodEnd": "Present",
+      "bullets": [
+        "Built a secure URL management platform with custom aliases, password-protected links, expiration dates, and JWT-based authentication.",
+        "Implemented analytics dashboards with click tracking, device insights, geographic insights, and Redis-backed redirect caching.",
+        "Added API rate limiting and QR code generation to improve performance and protect the service from abuse."
+      ],
+      "desc": "Production-ready URL management platform with authentication, analytics, Redis caching, QR generation, and rate limiting.",
+      "tech": [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Redis",
+        "JWT",
+        "Chart.js"
+      ]
+    },
+    {
+      "id": 2,
+      "role": "Full Stack Developer",
+      "company": "LifePath AI",
+      "companyShort": "LIFEPATH AI",
+      "type": "Project",
+      "location": "India",
+      "period": "2026",
+      "periodEnd": "Present",
+      "bullets": [
+        "Built an AI career and financial planning platform using Gemini API integration and a modern React frontend.",
+        "Used MongoDB indexing on frequently queried fields to improve API response time during testing.",
+        "Set up Jest coverage and GitHub Actions CI/CD to keep the project deployable and stable."
+      ],
+      "desc": "AI-powered career planning platform with Gemini API, MongoDB indexing, Jest tests, and CI/CD workflows.",
+      "tech": [
+        "React.js",
+        "Node.js",
+        "MongoDB",
+        "Gemini API",
+        "AWS S3",
+        "Jest",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "id": 3,
+      "role": "Full Stack Developer",
+      "company": "Nagrik Awaaz",
+      "companyShort": "NAGRIK AWAAZ",
+      "type": "Project",
+      "location": "India",
+      "period": "2026",
+      "periodEnd": "Present",
+      "bullets": [
+        "Built a civic complaint platform with role-based access control for citizens, officers, and admins.",
+        "Implemented Socket.io for real-time complaint updates and Redux Toolkit for shared client state.",
+        "Added server-side pagination and MongoDB indexing to handle complaint growth cleanly."
+      ],
+      "desc": "Civic complaint management platform with RBAC, real-time updates, Redux Toolkit, and MongoDB optimization.",
+      "tech": [
+        "React.js",
+        "Redux Toolkit",
+        "Node.js",
+        "MongoDB",
+        "Socket.io",
+        "JWT"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "project-shortenlink.png Pro",
+      "subtitle": "Production-ready URL Management Platform",
+      "type": "Web Application",
+      "link": "https://shorten-link-pro.vercel.app",
+      "image": "/assets/p1.png",
+      "tech": [
+        "React.js",
+        "Node.js",
+        "MongoDB",
+        "Redis",
+        "JWT",
+        "QR Code",
+        "Chart.js"
+      ],
+      "desc": "Secure URL shortening platform with custom aliases, password-protected links, expiration dates, QR code generation, analytics, Redis caching, and rate limiting."
+    },
+    {
+      "id": 2,
+      "title": "LifePath AI",
+      "subtitle": "AI Career Planning Platform",
+      "type": "AI Application",
+      "link": "https://lifepathai-peach.vercel.app/",
+      "image": "/assets/p2.png",
+      "tech": [
+        "React.js",
+        "Node.js",
+        "MongoDB",
+        "Gemini API",
+        "AWS S3",
+        "Jest"
+      ],
+      "desc": "AI-powered career planning platform with Gemini API integration, MongoDB indexing, Jest tests, and GitHub Actions CI/CD."
+    },
+    {
+      "id": 3,
+      "title": "Nagrik Awaaz",
+      "subtitle": "Civic Complaint Management Platform",
+      "type": "Full Stack Application",
+      "link": "https://nagrik-awaz.vercel.app/",
+      "image": "/assets/p3.png",
+      "tech": [
+        "React.js",
+        "Redux Toolkit",
+        "Node.js",
+        "MongoDB",
+        "Socket.io",
+        "JWT"
+      ],
+      "desc": "Role-based civic complaint platform with real-time status updates, Redux Toolkit, and MongoDB optimization."
+    }
+  ],
+  "publications": [
+    {
+      "id": 1,
+      "title": "Google Generative AI Fundamentals",
+      "platform": "Google",
+      "year": "2026",
+      "link": "https://media.licdn.com/dms/image/v2/D562DAQF5ZVlEKuL90A/profile-treasury-document-images_1280/B56ZzI4ZOPJMAU-/1/1772896756780?e=1785974400&v=beta&t=NgFBHEhJjt3uax77nikyTSX62B1GCp958s87Djqu0Ac",
+      "desc": "Prompt engineering, LLM concepts, and AI application development."
+    },
+    {
+      "id": 2,
+      "title": "MongoDB Certified Developer",
+      "platform": "MongoDB University",
+      "year": "2025",
+      "link": "https://learn.mongodb.com/c/RkVAq7jOTFyBKtHwJYuCVQ",
+      "desc": "Schema design, indexing, and aggregation pipelines for production-ready databases."
+    },
+    {
+      "id": 3,
+      "title": "300+ LeetCode Problems Solved",
+      "platform": "LeetCode",
+      "year": "2026",
+      "link": "https://leetcode.com/u/vanshmalik1983/",
+      "desc": "Consistent practice across arrays, trees, graphs, dynamic programming, and core DSA patterns."
+    }
+  ],
+  "socials": [
+    {
+      "label": "GitHub",
+      "href": "https://github.com/vanshmalik1983"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/vanshmalik-cse/"
+    },
+    {
+      "label": "LeetCode",
+      "href": "https://leetcode.com/u/vanshmalik1983/"
+    }
+  ]
+}
