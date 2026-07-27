@@ -124,7 +124,7 @@
   "projects": [
     {
       "id": 1,
-      "title": "project-shortenlink.png Pro",
+      "title": "Shortenlink Pro",
       "subtitle": "Production-ready URL Management Platform",
       "type": "Web Application",
       "link": "https://shorten-link-pro.vercel.app",
