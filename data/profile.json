@@ -43,7 +43,14 @@
     "Java",
     "Node.js",
     "MongoDB",
-    "Redis"
+    "Redis",
+    "JWT",
+    "Socket.io",
+    "Chart.js",
+    "Gemini API",
+    "Python",
+    "Tailwind CSS",
+    "Git"    
   ],
   "experience": [
     {
