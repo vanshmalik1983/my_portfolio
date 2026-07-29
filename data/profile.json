@@ -92,7 +92,7 @@
         "Used MongoDB indexing on frequently queried fields to improve API response time during testing.",
         "Set up Jest coverage and GitHub Actions CI/CD to keep the project deployable and stable."
       ],
-      "desc": "AI-powered career planning platform with Gemini API, MongoDB indexing, Jest tests, and CI/CD workflows.",
+      "desc": "AI-powered career planning platform with Gemini , MongoDB indexing, Jest tests, and CI/CD workflows.",
       "tech": [
         "React.js",
         "Node.js",
