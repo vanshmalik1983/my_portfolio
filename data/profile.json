@@ -139,6 +139,8 @@
       "tech": [
         "React.js",
         "Node.js",
+        "JavaScript",
+        "Express.js",
         "MongoDB",
         "Redis",
         "JWT",
